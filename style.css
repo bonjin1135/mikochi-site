@@ -45,12 +45,9 @@ a {
     font-size: 20px;
     display: block;
     width: 100%;
-    transition: 0.3s;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 a:hover {
     color: crimson;
-    transform: scale(1.05);
 }
 nav {
     text-align: center;
@@ -88,7 +85,8 @@ nav a {
 .video-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-    color: hotpink;
+    color: white;
+    background-color: hotpink;
 }
 #links {
     margin-top: 40px;
@@ -102,4 +100,10 @@ nav a {
     border-radius: 30px;
     display: inline-block;
     width: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+#links a:hover {
+    background-color: deeppink;
+    transform: translateY(-3px);
 }
