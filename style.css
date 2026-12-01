@@ -89,8 +89,8 @@ nav a {
     background-color: hotpink;
 }
 .video-card img {
-    width: 100px;
-    height: 120px;
+    width: 180px;
+    height: 100px;
     object-fit: cover;
     border-radius: 10px;
     border: none;
