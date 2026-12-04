@@ -63,12 +63,14 @@ nav a {
     margin: 0 15px;
     text-align: right;
 }
-.video-container {
+.video-container, 
+.music-container {
     display: flex;
     gap:20px;
     justify-content: center;
 }
-.video-card {
+.video-card,
+.music-card {
     background-color: white;
     padding: 15px;
     border-radius: 15px;
@@ -78,17 +80,20 @@ nav a {
     color: black;
     transition: 0.3s;
 }
-.video-card p {
+.video-card p, 
+.music-card p {
     font-size: 14px;
     margin-top: 10px;
 }
-.video-card:hover {
+.video-card:hover, 
+.music-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
     color: white;
     background-color: hotpink;
 }
-.video-card img {
+.video-card img, 
+.music-card img {
     width: 180px;
     height: 100px;
     object-fit: cover;
@@ -102,7 +107,7 @@ nav a {
     padding-top: 20px;
 }
 #links a {
-    background-color: hotpink;
+    background-color: red;
     color: white;
     padding: 12px 20px;
     border-radius: 30px;
@@ -114,4 +119,56 @@ nav a {
 #links a:hover {
     background-color: deeppink;
     transform: translateY(-3px);
+}
+.top-button {
+    position: fixed;
+    bottom: 20px;
+    left: 20px; 
+    background-color: hotpink;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    width: auto;
+}
+.top-button:hover {
+    color: white;
+}
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    text-align: right;
+    color: gray;
+}
+@media (max-width: 768px) {
+    .video-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .music-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .video-card,
+    .music-card {
+        width: 90%;
+        max-width: 350px;
+    }
+    
+    .profile-img {
+        width: 80%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
 }
