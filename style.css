@@ -141,12 +141,8 @@ footer {
     color: gray;
 }
 @media (max-width: 768px) {
-    .video-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .music-container {
+    .video-container,
+    .music-container{
         flex-direction: column;
         align-items: center;
     }
